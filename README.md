@@ -1,82 +1,99 @@
-# 👋 Hey, I'm Kavish Shah
+<!-- SPIDER-VERSE INSPIRED PROFILE README -->
+<h1 align="center">🕷️ KAVISH SHAH</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:166534,100:22c55e&height=180&section=header&text=Learn%20.%20Build%20.%20Repeat&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Learn, Build, Repeat banner" />
-</p>
-
-<p align="center">
-  <b>Computer Science student | C programmer | Curious builder</b><br/>
-  Turning concepts into small, useful projects one commit at a time.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:081A35,45:123C69,75:B1132A,100:ED1C24&height=210&section=header&text=FRIENDLY%20NEIGHBORHOOD%20DEVELOPER&fontSize=27&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Learn%20%7C%20Build%20%7C%20Level%20Up&descAlignY=60&descSize=15" width="100%" alt="Spider-Verse inspired developer banner"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ACEkavish"><img src="https://img.shields.io/badge/GitHub-ACEkavish-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
-  <img src="https://img.shields.io/badge/Focus-Computer%20Science-166534?style=for-the-badge" alt="Computer Science"/>
-  <img src="https://img.shields.io/badge/Currently%20Learning-C-00599C?style=for-the-badge&logo=c" alt="Currently learning C"/>
+  <b>🎓 Computer Science Student @ NMIMS</b><br/>
+  <i>Semester 1 completed. The next chapter is loading...</i>
 </p>
 
-## 🧑‍💻 About Me
-
-- 🎓 Incoming Computer Science student at **NMIMS, Class of 2030**
-- 🌱 Building a strong foundation in **C, problem-solving, and programming fundamentals**
-- 🧠 Practising loops, arrays, functions, strings, and algorithms through hands-on programs
-- 🛠️ Interested in growing from classroom exercises to practical projects
-- 🎯 Goal: write readable code, understand the logic, and keep improving
-
-## 🧰 Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,git,github,vscode&theme=dark" alt="C, Git, GitHub and VS Code icons"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-SEM%201%20COMPLETED-ED1C24?style=for-the-badge&logo=bookstack&logoColor=white" alt="Semester 1 completed"/>
+  <img src="https://img.shields.io/badge/CLASS-2030-123C69?style=for-the-badge" alt="Class of 2030"/>
+  <img src="https://img.shields.io/badge/LEARNING-C%20%7C%20PYTHON-081A35?style=for-the-badge&logo=code" alt="Learning C and Python"/>
 </p>
 
-## 🚀 Projects I'm Building
+---
 
-| Project | What it practises |
+## 🕸️ The Origin Story
+
+Hey! I'm **Kavish**, a Computer Science student who enjoys figuring out how things work and turning new concepts into code.
+
+- 🎓 Studying Computer Science at **NMIMS** (Class of 2030)
+- ✅ Completed **Semester 1**
+- 💻 Building my programming foundation with **C**
+- 🧩 Practising problem-solving, logic, data structures basics, and clean coding
+- 🐍 Exploring **Python** and looking forward to building more practical projects
+- 🎯 Mission: keep learning, keep shipping, and make every project better than the last
+
+## 🧪 My Tech Toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,python,git,github,vscode&theme=dark" alt="C, Python, Git, GitHub and VS Code"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C-123C69?style=flat-square&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-ED1C24?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-081A35?style=flat-square&logo=github&logoColor=white"/>
+</p>
+
+## 🧰 Things I've Been Building
+
+| Project | What I'm learning |
 |---|---|
-| [C Programming Practice](https://github.com/ACEkavish?tab=repositories) | Fundamentals, conditions, loops, functions, arrays, and strings |
-| [Bubble Sort](https://github.com/ACEkavish/bubble-sort) | Sorting logic and algorithm basics |
-| [Calculator](https://github.com/ACEkavish/calculator) | Arithmetic operations and decision-making |
-| [Grade Calculator](https://github.com/ACEkavish/Grade_calculator) | Conditions and grade calculation |
+| [C Programming Collection](https://github.com/ACEkavish/c-programming-collection) | Programming fundamentals and problem-solving |
+| [Bubble Sort](https://github.com/ACEkavish/bubble-sort) | Sorting and algorithm basics |
+| [Calculator](https://github.com/ACEkavish/calculator) | Operators, input, and decision-making |
+| [Grade Calculator](https://github.com/ACEkavish/Grade_calculator) | Conditional logic |
 
-> Most projects are learning exercises. I'm improving them as I learn new concepts.
+> 🧠 These projects are part of my learning journey. I'm continuously improving them as I gain experience.
 
-## 📌 Current Learning Roadmap
+## 🎯 Next Missions
 
-- [x] C fundamentals and decision-making
-- [x] Loops, functions, arrays, and strings practice
-- [ ] Organise programs into topic-wise collections with clear READMEs
-- [ ] Add input validation and test cases to existing projects
-- [ ] Build a practical C project using files and structures
-- [ ] Explore Python and web development after strengthening the basics
+- [x] Complete Semester 1
+- [x] Practise C fundamentals, loops, functions, arrays, and strings
+- [x] Organise C practice programs into a collection
+- [ ] Strengthen Python fundamentals
+- [ ] Build a larger project with practical use
+- [ ] Learn data structures and algorithms
+- [ ] Collaborate on an open-source project
 
-## 📊 GitHub Snapshot
+## 📡 My GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ACEkavish&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats for ACEkavish"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ACEkavish&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ACEkavish&show_icons=true&theme=tokyonight&hide_border=true&bg_color=081A35&title_color=ED1C24&icon_color=58A6FF&text_color=FFFFFF" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ACEkavish&layout=compact&theme=tokyonight&hide_border=true&bg_color=081A35&title_color=ED1C24&text_color=FFFFFF" alt="Most used languages"/>
 </p>
 
 <p align="center">
-  <img width="95%" src="https://streak-stats.demolab.com?user=ACEkavish&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak"/>
+  <img width="95%" src="https://streak-stats.demolab.com?user=ACEkavish&theme=tokyonight&hide_border=true&background=081A35&ring=ED1C24&fire=ED1C24&currStreakLabel=58A6FF" alt="GitHub contribution streak"/>
 </p>
 
-## 🐍 Contribution Snake
+## 🕷️ Contribution Web
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ACEkavish/ACEkavish/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ACEkavish/ACEkavish/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated snake eating my GitHub contributions" src="https://raw.githubusercontent.com/ACEkavish/ACEkavish/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ACEkavish/ACEkavish/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ACEkavish/ACEkavish/output/github-contribution-grid-snake.svg"/>
+    <img alt="Animated contribution snake" src="https://raw.githubusercontent.com/ACEkavish/ACEkavish/output/github-contribution-grid-snake.svg" width="100%"/>
   </picture>
 </p>
 
-## 🤝 Let's Connect
+## 🤝 Find Me Across the Web
 
-- 💻 GitHub: [@ACEkavish](https://github.com/ACEkavish)
-- 📬 Email: [kavishh11shahh@gmail.com](mailto:kavishh11shahh@gmail.com)
+<p align="center">
+  <a href="https://github.com/ACEkavish"><img src="https://img.shields.io/badge/GitHub-ACEkavish-081A35?style=for-the-badge&logo=github" alt="GitHub"/></a>
+  <a href="mailto:kavishh11shahh@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-ED1C24?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
 
 <p align="center">
-  <i>Small steps. Clear logic. Consistent progress.</i>
+  <b>🕸️ One semester down. A whole universe of code ahead.</b><br/>
+  <i>Stay curious. Keep building. Make your own origin story.</i>
 </p>
