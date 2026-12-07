@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate spider contribution calendar
 
 on:
   schedule:
@@ -12,18 +12,24 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate the contribution snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - name: Check out repository
+        uses: actions/checkout@v4
 
-      - name: Publish the generated SVGs
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Generate calendar from GitHub profile
+        run: |
+          mkdir -p dist
+          python scripts/generate_spider_calendar.py
+
+      - name: Publish animated calendar
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
+          keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
