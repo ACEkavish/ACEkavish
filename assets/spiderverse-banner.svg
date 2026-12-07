@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">Kavish Shah, Spider-Verse inspired developer banner</title>
+<desc id="desc">Original comic-book style banner with red and blue action panels, a geometric web motif and developer-themed typography.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#07152c"/><stop offset=".52" stop-color="#102f55"/><stop offset="1" stop-color="#270d24"/>
+  </linearGradient>
+  <linearGradient id="slash" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#ed1c24"/><stop offset="1" stop-color="#ff5260"/>
+  </linearGradient>
+  <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.6" fill="#fff" opacity=".22"/>
+  </pattern>
+  <clipPath id="clip"><rect width="1200" height="280" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="280" fill="url(#bg)"/>
+  <path d="M0 0H390L235 280H0Z" fill="#ed1c24" opacity=".9"/>
+  <path d="M1200 0H1000L1120 280H1200Z" fill="#168bd2" opacity=".78"/>
+  <path d="M0 220L320 0H430L110 280H0Z" fill="#ff4352" opacity=".22"/>
+  <path d="M1200 65L960 280H850L1080 0H1200Z" fill="#4bc4ff" opacity=".2"/>
+  <rect width="1200" height="280" fill="url(#dots)"/>
+  <g stroke="#d9f1ff" stroke-width="1.5" opacity=".5" fill="none">
+    <path d="M0 0L210 140L0 280M0 0L140 280M0 0L70 280M0 0L300 90M0 0L300 190"/>
+    <path d="M1200 0L990 140L1200 280M1200 0L1060 280M1200 0L1130 280M1200 0L900 90M1200 0L900 190"/>
+    <path d="M0 70Q105 72 210 140Q105 208 0 210M0 125Q105 128 210 140Q105 153 0 155"/>
+    <path d="M1200 70Q1095 72 990 140Q1095 208 1200 210M1200 125Q1095 128 990 140Q1095 153 1200 155"/>
+  </g>
+  <g fill="#07152c" opacity=".72">
+    <path d="M0 246h52v-38h24v38h26v-62h28v62h20v-30h34v30h36v-48h22v48h30v-70h28v70h28v-35h26v35h28v34H0z"/>
+    <path d="M760 280v-42h24v-62h24v62h24v-28h30v28h20v-75h28v75h25v-48h25v48h30v-90h30v90h24v-42h25v42h45v42z"/>
+  </g>
+  <g transform="translate(600 38)" opacity=".95">
+    <path d="M0 0L8 18L26 10L18 29L36 38L16 44L18 64L0 52L-18 64L-16 44L-36 38L-18 29L-26 10L-8 18Z" fill="url(#slash)" stroke="#fff" stroke-width="2"/>
+    <path d="M-7 29L7 43M7 29L-7 43" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="600" y="132" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="900" letter-spacing="3" fill="#fff" stroke="#07152c" stroke-width="2" paint-order="stroke">KAVISH SHAH</text>
+  <text x="600" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="4" fill="#ff5361">FRIENDLY NEIGHBORHOOD DEVELOPER</text>
+  <path d="M365 194H835" stroke="#54c7ff" stroke-width="3"/>
+  <text x="600" y="226" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" letter-spacing="3" fill="#dcecff">LEARN  •  BUILD  •  LEVEL UP</text>
+</g>
+</svg>
