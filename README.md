@@ -2,7 +2,7 @@
 <h1 align="center">🕷️ KAVISH SHAH</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:081A35,45:123C69,75:B1132A,100:ED1C24&height=210&section=header&text=FRIENDLY%20NEIGHBORHOOD%20DEVELOPER&fontSize=27&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Learn%20%7C%20Build%20%7C%20Level%20Up&descAlignY=60&descSize=15" width="100%" alt="Spider-Verse inspired developer banner"/>
+  <img src="https://raw.githubusercontent.com/ACEkavish/ACEkavish/main/assets/spiderverse-banner.svg" width="100%" alt="Spider-Verse inspired developer banner"/>
 </p>
 
 <p align="center">
