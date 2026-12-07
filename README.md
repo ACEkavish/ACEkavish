@@ -77,7 +77,11 @@ Hey! I'm **Kavish**, a Computer Science student who enjoys figuring out how thin
 ## 🕷️ Contribution Web
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ACEkavish/ACEkavish/main/assets/spider-contribution.svg" width="100%" alt="Animated spider crawling across a contribution-themed web"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ACEkavish/ACEkavish/output/spider-contribution-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ACEkavish/ACEkavish/output/spider-contribution-light.svg"/>
+    <img src="https://raw.githubusercontent.com/ACEkavish/ACEkavish/output/spider-contribution-dark.svg" width="100%" alt="Real GitHub contribution calendar with an animated spider"/>
+  </picture>
 </p>
 
 ## 🤝 Find Me Across the Web
